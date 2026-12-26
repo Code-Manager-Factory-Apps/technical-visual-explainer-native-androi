@@ -1,0 +1,9 @@
+{
+  "name": "Fieldnotes · Visual explainer",
+  "short_name": "Fieldnotes",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#f6f4ef",
+  "icons": []
+}
