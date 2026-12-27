@@ -1,0 +1,27 @@
+{
+  "name": "Fieldnotes Visual Explainer",
+  "shortName": "Fieldnotes",
+  "tagline": "Decode dense technical instructions into clear, printable visuals.",
+  "colors": {
+    "paper": "#f6f4ef",
+    "paperPure": "#ffffff",
+    "ink": "#202729",
+    "inkMuted": "#4b5553",
+    "primary": "#315f54",
+    "primaryDark": "#244a41",
+    "primarySoft": "#537b72",
+    "accentAmber": "#d59b52",
+    "accentCopper": "#c37539",
+    "border": "#bdc5bd"
+  },
+  "typography": {
+    "ui": "Lato",
+    "display": "Lato",
+    "license": "SIL Open Font License 1.1"
+  },
+  "icon": {
+    "viewBox": "0 0 1024 1024",
+    "cornerRadius": 224,
+    "safeZoneInset": 192
+  }
+}
