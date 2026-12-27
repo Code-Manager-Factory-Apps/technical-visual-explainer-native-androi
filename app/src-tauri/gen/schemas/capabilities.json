@@ -1,0 +1,1 @@
+{"main-window":{"identifier":"main-window","description":"Allow the explainer window to open and save user-selected documents and share generated exports.","local":true,"windows":["main"],"permissions":["core:default","dialog:allow-open","dialog:allow-save","sharekit:allow-share-file"]}}

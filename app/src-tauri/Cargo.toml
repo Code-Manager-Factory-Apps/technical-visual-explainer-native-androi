@@ -1,0 +1,19 @@
+[package]
+name = "technical-visual-explainer"
+version = "0.1.0"
+description = "Offline technical visual explainer"
+authors = ["Technical Visual Explainer"]
+edition = "2021"
+
+[lib]
+name = "technical_visual_explainer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-sharekit = "=0.4.0-rc.9"

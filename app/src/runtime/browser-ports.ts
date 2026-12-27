@@ -55,11 +55,19 @@ const documents: DocumentPort = {
       input.onchange = async () => {
         const file = input.files?.[0];
         if (!file) return resolve(null);
-        if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
-          resolve({ name: file.name, mimeType: file.type || 'application/pdf', text: '' });
+        const mimeType = file.type || (file.name.toLowerCase().endsWith('.pdf') ? 'application/pdf' : 'text/plain');
+        if (mimeType === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
+          try {
+            const { ingestBrowserFile } = await import('../intake/intake-pipeline');
+            const result = await ingestBrowserFile(file);
+            if (!result.ok) throw new Error(`${result.message} ${result.actionHint}`);
+            resolve({ name: result.document.name, mimeType, text: result.document.text });
+          } catch (error) {
+            reject(error);
+          }
           return;
         }
-        resolve({ name: file.name, mimeType: file.type || 'text/plain', text: await file.text() });
+        resolve({ name: file.name, mimeType, text: await file.text() });
       };
       input.oncancel = () => resolve(null);
       input.click();
