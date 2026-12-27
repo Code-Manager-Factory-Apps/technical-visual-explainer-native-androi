@@ -1,0 +1,13 @@
+{
+  "source": "# Field setup\n1. Check the inlet.\n2. If pressure is low, inspect the filter.\n2.1. Remove the filter cover.\n3. Set flow to 1.25 L/min; keep it between 0.8–1.5 L/min.\n4. Do not open the housing while powered.\n5. Record the result.\n6. Confirm the display.\n7. Check the seal.\n8. Refit the cover.\n9. Restart the unit.\n10. Verify the reading.\n\n## Terms\nBleed valve: a valve used to release trapped air.\n\nWARNING: Isolate power before opening the housing. Keep the area dry until the cover is refitted.\n\n## Unclear decision\n1. If the indicator is red, stop and request service.",
+  "expected": {
+    "stepNumberTokens": ["1", "2", "2.1", "3", "4", "5", "6", "7", "8", "9", "10", "1"],
+    "nestedStepParentNumberToken": "2",
+    "quantityTexts": ["1.25 L/min", "0.8–1.5 L/min"],
+    "negationText": "Do not open the housing while powered.",
+    "term": "Bleed valve",
+    "warningMustInclude": "Keep the area dry until the cover is refitted.",
+    "warningMustExclude": "Unclear decision",
+    "reviewFlagKind": "ambiguous-branch"
+  }
+}
